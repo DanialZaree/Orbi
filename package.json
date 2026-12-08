@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "concurrently": "^10.0.7",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1"
   }
 }
