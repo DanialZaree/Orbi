@@ -22,7 +22,7 @@
     "google-auth-library": "^10.5.0",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.7",
-    "resend": "^6.18.1"
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
